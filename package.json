@@ -1,0 +1,65 @@
+{
+  "name": "rivet",
+  "version": "0.1.0",
+  "description": "A small Bun-only typed HTML builder for SSR. Plain functions, no JSX, no template strings.",
+  "keywords": [
+    "html",
+    "ssr",
+    "builder",
+    "typescript",
+    "bun",
+    "svg",
+    "components",
+    "web-components"
+  ],
+  "homepage": "https://github.com/brielov/rivet#readme",
+  "bugs": "https://github.com/brielov/rivet/issues",
+  "license": "MIT",
+  "author": "Gabriel Vaquer <brielov@icloud.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brielov/rivet.git"
+  },
+  "type": "module",
+  "module": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src/index.ts",
+    "src/runtime.ts",
+    "src/types.ts",
+    "src/attributes.ts",
+    "src/svg.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "format": "oxfmt"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "oxfmt": "^0.55.0",
+    "oxlint": "^1.70.0",
+    "oxlint-tsgolint": "^0.23.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
+  }
+}
